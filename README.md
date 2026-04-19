@@ -2,7 +2,7 @@
 
 `HermesAuto` 是一个面向普通 Windows 用户的 `Hermes Agent` 一键安装工具。
 
-它的目标很直接：尽量把 `WSL2 + Ubuntu + Hermes Agent + 模型预配置` 这条原本偏开发者的安装链路，封装成一个朋友也能直接双击使用的中文 GUI 工具。
+它的目标很直接：尽量把 `WSL2 + Ubuntu + Hermes Agent + 模型预配置` 这条原本偏开发者的安装链路，封装成一个完全不懂代码的朋友也能直接双击使用的中文 GUI 工具。
 
 项目免费开源，采用 `MIT License`。
 
