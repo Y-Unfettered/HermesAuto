@@ -1,0 +1,12 @@
+.dist-build/
+.pyinstaller-build/
+dist/
+release/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.msi
+*.wsl
+*.exe
+installer-config.json
