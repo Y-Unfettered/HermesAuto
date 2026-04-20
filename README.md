@@ -1,5 +1,10 @@
 # HermesAuto
 
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D4)](./README.md)
+[![Python](https://img.shields.io/badge/Python-3.13%2B-3776AB)](./README.md)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![Status](https://img.shields.io/badge/Status-V1.0-111111)](./README.md)
+
 `HermesAuto` 是一个面向普通 Windows 用户的 `Hermes Agent` 一键安装工具。
 
 它的目标很直接：尽量把 `WSL2 + Ubuntu + Hermes Agent + 模型预配置` 这条原本偏开发者的安装链路，封装成一个完全不懂代码的朋友也能直接双击使用的中文 GUI 工具。
